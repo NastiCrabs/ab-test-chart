@@ -1,0 +1,179 @@
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.card {
+  background: var(--panel);
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 6px 20px rgba(2, 6, 23, 0.06);
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin: 0 40px 12px 40px;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.controlsRow {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.iconBtn {
+  height: 30px;
+  padding: 0 10px;
+  display: inline-flex;
+  align-items: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.exportBtn {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.zoomBlock {
+  display: flex;
+  align-items: center;
+}
+
+.zoomBtn {
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--text);
+}
+
+.minus {
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+
+.plus {
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+.resetBtn {
+  background: none;
+  border: none;
+}
+
+.resetIcon {
+  width: 11px;
+  height: 11px;
+  color: #5e5d67;
+  cursor: pointer;
+  display: block;
+}
+
+.dark .resetIcon {
+  color: white;
+}
+
+img.invertOnDark {
+  filter: invert(1) brightness(1.2);
+}
+
+.spinningIcon,
+.spin .resetIcon {
+  animation: rotateReset 0.5s linear;
+}
+
+@keyframes rotateReset {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.chartWrap {
+  width: 100%;
+  height: 420px;
+  min-height: 320px;
+  border-radius: 8px;
+  overflow: visible;
+  position: relative;
+}
+
+.customTooltip {
+  background: var(--tooltip-bg);
+  color: var(--text);
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 10px 30px rgba(2, 6, 23, 0.12);
+  min-width: 220px;
+}
+
+.tooltipHeader {
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.tooltipRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  font-size: 13px;
+}
+
+.tooltipWinner {
+  width: 18px;
+  height: 18px;
+  margin-left: 8px;
+}
+
+.legendLabel {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 13px;
+}
+
+.legendDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+}
+
+@media (max-width: 1300px) and (min-width: 671px) {
+  .chartWrap {
+    height: 380px;
+  }
+}
+
+@media (max-width: 670px) {
+  .chartWrap {
+    height: 300px;
+  }
+
+  .title {
+    font-size: 16px;
+  }
+}

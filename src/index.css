@@ -1,0 +1,42 @@
+:root {
+  --bg: #ffffff;
+  --panel: #fbfbfd;
+  --text: #0f172a;
+  --muted: #6b7280;
+  --tooltip-bg: #ffffff;
+  --btn-bg: #111827;
+  --btn-text: #ffffff;
+  --border: rgba(16, 24, 40, 0.06);
+}
+
+[data-theme='dark'] {
+  --bg: #07071a;
+  --panel: #06061a;
+  --text: #e6eef8;
+  --muted: #9aa6c0;
+  --tooltip-bg: #071026;
+  --btn-bg: #111827;
+  --btn-text: #fff;
+  --border: rgba(255, 255, 255, 0.04);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    'Helvetica Neue',
+    Arial;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.recharts-default-tooltip {
+  display: none;
+}
