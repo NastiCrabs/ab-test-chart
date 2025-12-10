@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/ab-test-chart/static/css/main.dc3968bd.css",
+    "main.js": "/ab-test-chart/static/js/main.f0af1db8.js",
+    "static/media/generalbest.svg": "/ab-test-chart/static/media/generalbest.0300c413396262a97183ea688d724397.svg",
+    "static/media/technicalrefresh.svg": "/ab-test-chart/static/media/technicalrefresh.8a9e320e9ea2e96cef9156ca0c7ad12d.svg",
+    "static/media/interactunselect.svg": "/ab-test-chart/static/media/interactunselect.cacf02b1d2534b0076ebe1feca9334b3.svg",
+    "index.html": "/ab-test-chart/index.html",
+    "static/media/generalcalendar.svg": "/ab-test-chart/static/media/generalcalendar.fdb5594b8dfdfb267f4e203d678c5c54.svg",
+    "static/media/Vector.svg": "/ab-test-chart/static/media/Vector.08ad7597fb72f3dd545e38ef5adfb372.svg",
+    "main.dc3968bd.css.map": "/ab-test-chart/static/css/main.dc3968bd.css.map",
+    "main.f0af1db8.js.map": "/ab-test-chart/static/js/main.f0af1db8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dc3968bd.css",
+    "static/js/main.f0af1db8.js"
+  ]
+}
